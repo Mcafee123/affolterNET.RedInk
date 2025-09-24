@@ -1,0 +1,27 @@
+# API Keys and secrets
+__openai_api_key.sh
+__*.sh
+*api_key*
+*.key
+*.secret
+
+# PowerShell scripts (keeping switch script as bash)
+*.ps1
+
+# Deployed configuration (actual redink.ini is managed by the script)
+redink.ini
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.log
